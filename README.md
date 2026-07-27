@@ -6,7 +6,7 @@
 
 **b.s. computer science @ [carnegie mellon university](https://www.cs.cmu.edu/) · class of 2029**
 
-i research and build machine learning systems for the real world. currently a research assistant at the **cmu auton lab**, a founding engineer in **pear vc's prime cohort**, and founder of **civys**.
+i research and build machine learning systems for the real world. currently a research assistant at the **cmu auton lab**, and a founding engineer in **pear vc's prime cohort**.
 
 first-author publication at **isca 2024** · research across **georgia tech**, **uc berkeley**, and **harvard** · [swartz center](https://www.cmu.edu/swartz-center-for-entrepreneurship/) selected founder
 
